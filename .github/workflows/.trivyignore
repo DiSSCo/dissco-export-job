@@ -1,26 +1,8 @@
-# Jul 1 2025
-# Issue with GBIF library, is not used in the project.
-CVE-2025-52999
+# Dec 2, 2026
+# Issue with libssl3/libcrypto3/openssl
+CVE-2026-124709
+CVE-2026-107494
 
-# Sep 3, 2026
-# Issue with libexpat, alpine to update
-CVE-2026-66046
-CVE-2026-76956
-CVE-2026-76957
-
-# Sep 3, 2026
-# Issue with libssl3/libcrypto3
-CVE-2026-14456
-
-# Sep 3, 2026
-# Issue with tomcat, spring boot to update
-CVE-2026-65182
-CVE-2026-65905
-CVE-2026-68525
-
-# Sep 3, 2026
-# Some packages (e.g. dwc-api) use the 2.x version of Jackson. Need to upgrade these packages
-GHSA-r7wm-3cxj-wff9
-CVE-2026-54512
-CVE-2026-54513
-CVE-2025-52999
+# Dec 2, 2026
+# Issue with busybox/busybox-binsh/ssl_client
+CVE-2026-140044
