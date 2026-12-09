@@ -6,3 +6,15 @@ CVE-2026-107494
 # Dec 2, 2026
 # Issue with busybox/busybox-binsh/ssl_client
 CVE-2026-140044
+
+# Dec 8
+# Issue with Jackson 2, DwC lib needs to be updated
+CVE-2025-52999
+CVE-2026-68494
+CVE-2026-89425
+CVE-2026-54512
+CVE-2026-54513
+CVE-2026-68497
+CVE-2026-91776
+CVE-2026-91777
+CVE-2025-67030
